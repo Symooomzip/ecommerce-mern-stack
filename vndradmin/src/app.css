@@ -1,0 +1,9 @@
+.container {
+  display: flex;
+  color: #1d676c;
+}
+
+.link {
+  text-decoration: none;
+  color: inherit;
+}

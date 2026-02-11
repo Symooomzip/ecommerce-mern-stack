@@ -1,0 +1,48 @@
+.sidebar {
+  flex: 1;
+  height: calc(100vh - 50px); /*So it doesnt overflow over our navigation*/
+  background-color: #e8f8f7;
+  position: sticky;
+  top: 50px; /*50 cux of the top bar*/
+}
+
+.sidebarWrapper {
+  padding: 20px;
+  color: #1d676c;
+}
+
+.sidebarMenu {
+  margin-bottom: 10px;
+}
+
+.sidebarTitle {
+  font-size: 13px;
+  color: #1d676c;
+  margin-bottom: 5px;
+  font-family: "Encode sans expanded", sans-serif;
+}
+
+.sidebarList {
+  list-style: none;
+  padding: 5px;
+}
+
+.sidebarListItem {
+  padding: 5px;
+  margin-bottom: 2px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  border-radius: 10px;
+}
+
+.sidebarListItem.active,
+.sidebarListItem:hover {
+  background-color: #1d676c8f;
+  color: #fff;
+}
+
+.sidebarIcon {
+  margin-right: 5px;
+  font-size: 20px;
+}

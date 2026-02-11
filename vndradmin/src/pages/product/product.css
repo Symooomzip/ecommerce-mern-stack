@@ -1,0 +1,133 @@
+.product {
+  flex: 4;
+  padding: 20px;
+}
+
+.productTitleContainer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.productAddButton {
+  width: 80px;
+  border: none;
+  padding: 5px;
+  background-color: #1d676c;
+  color: #fcfcfc;
+  border-radius: 5px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.productTop {
+  display: flex;
+}
+
+.productTopRight {
+  flex: 1;
+  padding: 20px;
+  margin: 20px;
+  box-shadow: 0px 0px 14px -6px rgba(29, 103, 108, 0.48);
+  -webkit-box-shadow: 0px 0px 14px -6px rgba(29, 103, 108, 0.48);
+  -moz-box-shadow: 0px 0px 14px -6px rgba(29, 103, 108, 0.48);
+}
+
+.productTopLeft {
+  flex: 2;
+}
+
+.productInfoImg {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-right: 20px;
+}
+
+.productInfoTop {
+  display: flex;
+  align-items: center;
+}
+
+.productName {
+  font-weight: 500;
+}
+
+.productInfoBottom {
+  margin-top: 20px;
+  margin-left: 20px;
+}
+
+.productInfoItem {
+  display: flex;
+  width: 150px;
+  justify-content: space-between;
+}
+
+.productInfoValue {
+  font-weight: 300;
+}
+
+.productBottom {
+  padding: 20px;
+  margin: 20px;
+  box-shadow: 0px 0px 14px -6px rgba(29, 103, 108, 0.48);
+  -webkit-box-shadow: 0px 0px 14px -6px rgba(29, 103, 108, 0.48);
+  -moz-box-shadow: 0px 0px 14px -6px rgba(29, 103, 108, 0.48);
+}
+
+.productForm {
+  display: flex;
+  justify-content: space-between;
+}
+
+.productFormLeft {
+  display: flex;
+  flex-direction: column;
+}
+
+.productFormLeft > label {
+  margin-bottom: 10px;
+  color: #1d676cb6;
+}
+
+.productFormLeft > input {
+  margin-bottom: 10px;
+  border: none;
+  border-bottom: 1px solid #1d676c;
+  padding: 10px;
+}
+
+.productFormLeft > select {
+  margin-bottom: 10px;
+}
+
+.productUploadImg {
+  width: 100px;
+  height: 100px;
+  border-radius: 10px;
+  object-fit: cover;
+  margin-right: 20px;
+}
+
+.productFormRight {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+}
+
+.productUpload {
+  display: flex;
+  align-items: center;
+}
+
+.productAddButton {
+  border: none;
+  padding: 5px;
+  border-radius: 5px;
+  background-color: #1d676c;
+  color: #fcfcfc;
+  font-weight: 500;
+  cursor: pointer;
+}

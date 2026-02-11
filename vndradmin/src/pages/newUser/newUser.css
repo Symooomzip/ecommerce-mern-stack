@@ -1,0 +1,58 @@
+.newUser {
+  flex: 4;
+  padding: 20px;
+}
+.newUserForm {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.newUserItem {
+  width: 400px;
+  display: flex;
+  flex-direction: column;
+  margin-top: 10px;
+  margin-right: 20px;
+}
+
+.newUserItem > label {
+  margin-bottom: 10px;
+  font-size: 14px;
+  font-weight: 500;
+  color: #1d676c98;
+}
+
+.newUserItem > input {
+  height: 20px;
+  padding: 10px;
+  border: 1px solid #1d676c;
+  border-radius: 5px;
+}
+
+.newUserGender > input {
+  margin-top: 15px;
+}
+
+.newUserGender > label {
+  margin: 10px;
+  font-size: 18px;
+  color: #1d676c98;
+}
+
+.newUserSelect {
+  height: 40px;
+  border-color: #1d676c;
+  border-radius: 5px;
+}
+
+.newUserButton {
+  width: 200px;
+  border: none;
+  background-color: #1d676c;
+  color: #fcfcfc;
+  padding: 7px 10px;
+  font-weight: 500;
+  cursor: pointer;
+  border-radius: 10px;
+  margin-top: 30px;
+}
