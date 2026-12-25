@@ -85,8 +85,8 @@ Before running this project, make sure you have:
 ### 1. Clone the Repository
 
 ```bash
-git clone <your-repository-url>
-cd Projet
+git clone https://github.com/Symooomzip/ecommerce-mern-stack.git
+cd ecommerce-mern-stack
 ```
 
 ### 2. Backend Setup (API)
@@ -273,7 +273,7 @@ This project is open source and available under the MIT License.
 
 ## 👤 Author
 
-Your Name - [Your GitHub Profile](https://github.com/yourusername)
+Mohammed Fakir - [@Symooomzip](https://github.com/Symooomzip)
 
 ## 🙏 Acknowledgments
 
